@@ -28,7 +28,7 @@ function Header(){
             <p className="text-sm text-bold">Working at CaptureAtrip</p>
             <p className="text-sm text-bold">💻 Aspiring Front-End Developer <br></br> 🎓 TechSaksham Intern (Microsoft) <br></br> 🛠️ HTML • CSS • JS • React</p>
             <p className="text-sm text-bold">Providing effective solutions for front-end challenges</p>
-            <p className="text-sm text-bold">Lets learning and grow together</p>
+            <p className="text-sm text-bold">Lets learn and grow together</p>
             {/* <p className="text-sm">Catch me on</p> */}
 
             
